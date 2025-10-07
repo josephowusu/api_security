@@ -1,0 +1,904 @@
+Mon, 29 Sep 2025 12:42:47 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Mon, 29 Sep 2025 12:42:47 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 12:44:40 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Mon, 29 Sep 2025 12:44:40 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 12:44:47 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Mon, 29 Sep 2025 12:44:47 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:16:59 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:16:59 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:17:34 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:17:34 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:20:16 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:20:16 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:20:40 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:20:40 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:20:45 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:20:45 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:22:22 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:22:22 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:26:14 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:26:14 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:27:57 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:27:57 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:28:00 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:28:00 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:28:07 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:28:07 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:28:15 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:28:15 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:28:23 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:28:23 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:30:03 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:30:03 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:30:11 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:30:11 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:30:27 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:30:27 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 13:30:41 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 13:30:41 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:02:25 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:02:25 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:02:57 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:02:57 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:13:16 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:13:16 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:15:05 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:15:05 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:15:15 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:15:15 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:16:16 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:16:16 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:16:21 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:16:21 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:22:00 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:22:00 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:46:04 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:46:04 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:46:34 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:46:34 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:46:51 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:46:51 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:49:34 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:49:34 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:50:49 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:50:49 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:50:53 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:50:53 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:51:25 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:51:25 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:56:17 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:56:17 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:57:58 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:57:58 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:58:38 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:58:38 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:58:42 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:58:42 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:59:08 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:59:08 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 14:59:11 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 14:59:11 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:00:58 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:00:58 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:01:05 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:01:05 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:01:12 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:01:12 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:50:16 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:50:16 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:50:35 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:50:35 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:53:43 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:53:43 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:58:49 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:58:49 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:58:51 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:58:51 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:59:16 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:59:16 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:59:24 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:59:24 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:59:42 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:59:42 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 15:59:57 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 15:59:57 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:01:24 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:01:25 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:01:55 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:01:55 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:02:29 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:02:29 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:02:37 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:02:37 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:03:14 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:03:14 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:03:29 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:03:29 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:03:34 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:03:34 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:03:40 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:03:40 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:03:59 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:03:59 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:04:09 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:04:09 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:04:34 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:04:35 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:04:48 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:04:48 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:05:06 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:05:06 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:05:13 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:05:13 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:31:42 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:31:42 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:33:34 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:33:34 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:33:37 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:33:37 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:33:48 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:33:48 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:34:00 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:34:00 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:38:54 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:38:54 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:42:10 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:42:10 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:42:18 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:42:18 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:59:14 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:59:14 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 16:59:29 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 16:59:29 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 17:27:01 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 17:27:01 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:29:52 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:29:52 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:30:25 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:30:25 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:31:21 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:31:21 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:32:22 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:32:22 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:36:13 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:36:13 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:37:33 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:37:33 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:38:27 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:38:27 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:39:15 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:39:15 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:39:41 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:39:41 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:40:57 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:40:57 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:42:52 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:42:52 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:43:00 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:43:00 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:43:43 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:43:43 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 18:43:49 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 18:43:49 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:07:29 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:07:29 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:07:44 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:07:44 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:08:28 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:08:28 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:09:47 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:09:47 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:10:25 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:10:25 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:10:29 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:10:29 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:11:12 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:11:12 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:11:19 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:11:19 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:17:41 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:17:41 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:22:10 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:22:10 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:22:12 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:22:12 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:23:40 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:23:40 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:24:13 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:24:13 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:24:19 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:24:19 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:27:10 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:27:10 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:44:49 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:44:49 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:45:12 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:45:12 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:46:13 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:46:13 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:47:44 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:47:44 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:48:09 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:48:09 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:48:20 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:48:20 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:50:44 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:50:44 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:50:52 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:50:52 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:51:17 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:51:17 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:51:22 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:51:22 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:51:49 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:51:49 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:51:58 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:51:58 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 20:52:06 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 20:52:06 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:10:40 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:10:40 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:11:05 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:11:05 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:11:36 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:11:36 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:11:59 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:11:59 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:52:11 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:52:11 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:55:09 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:55:09 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:55:18 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:55:18 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:55:21 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:55:21 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:56:03 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:56:03 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:56:08 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:56:08 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:56:15 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:56:15 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:56:32 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:56:32 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:56:43 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:56:43 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:56:47 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:56:47 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:58:05 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:58:05 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 21:59:04 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 21:59:04 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:00:40 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:00:40 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:01:04 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:01:04 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:01:07 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:01:07 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:01:16 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:01:16 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:01:20 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:01:20 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:01:30 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:01:30 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:01:41 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:01:41 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:09:26 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:09:26 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:20:56 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:20:56 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:22:27 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:22:27 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:45:07 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:45:07 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:45:29 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:45:29 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:46:05 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:46:05 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:46:09 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:46:09 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:46:16 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:46:16 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:47:16 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:47:16 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:48:40 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:48:40 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:48:55 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:48:55 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:49:06 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:49:06 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:49:11 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:49:11 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:50:01 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:50:01 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:50:18 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:50:18 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:50:31 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:50:31 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:56:20 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:56:20 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:57:43 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:57:43 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:57:49 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:57:49 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:57:52 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:57:52 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 22:59:09 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 22:59:09 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:00:02 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:00:02 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:00:21 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:00:21 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:00:55 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:00:55 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:01:02 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:01:02 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:01:06 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:01:06 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:01:39 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:01:39 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:02:12 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:02:12 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:02:17 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:02:17 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:02:24 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:02:24 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:06:12 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:06:12 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:06:51 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:06:51 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 29 Sep 2025 23:19:37 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Mon, 29 Sep 2025 23:19:37 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:11:38 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Wed, 01 Oct 2025 13:11:38 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:26:52 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Wed, 01 Oct 2025 13:26:52 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:30:10 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Wed, 01 Oct 2025 13:30:10 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:31:08 GMT ==> (Main.ts):  Server is running on http://localhost:3001 
+
+Wed, 01 Oct 2025 13:31:08 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:32:06 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:32:06 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:32:12 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:32:12 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:32:34 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:32:34 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:32:55 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:32:55 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:33:48 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:33:48 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:36:58 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:36:58 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:40:15 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:40:15 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:42:11 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:42:11 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:43:09 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:43:09 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:44:33 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:44:33 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:45:11 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:45:11 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:45:22 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:45:22 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:46:06 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:46:06 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:46:12 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:46:12 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 13:47:25 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 13:47:25 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:19:46 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:19:46 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:20:19 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:20:19 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:22:03 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:22:03 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:22:09 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:22:09 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:22:18 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:22:18 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:29:52 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:29:52 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:29:57 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:29:57 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:30:38 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:30:38 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Wed, 01 Oct 2025 15:32:28 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Wed, 01 Oct 2025 15:32:28 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 08:33:54 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 08:33:54 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 11:16:14 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 11:16:14 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 11:16:42 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 11:16:42 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 11:16:51 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 11:16:51 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 11:17:21 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 11:17:21 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:22:55 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:22:55 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:23:24 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:23:24 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:26:23 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:26:23 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:26:28 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:26:28 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:26:36 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:26:36 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:27:42 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:27:42 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:28:07 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:28:07 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:29:10 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:29:10 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:36:49 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:36:49 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:36:57 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:36:57 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:37:00 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:37:00 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Thu, 02 Oct 2025 15:37:34 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Thu, 02 Oct 2025 15:37:34 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Fri, 03 Oct 2025 05:05:34 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Fri, 03 Oct 2025 05:05:34 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Fri, 03 Oct 2025 08:17:58 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Fri, 03 Oct 2025 08:17:58 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Fri, 03 Oct 2025 11:47:14 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Fri, 03 Oct 2025 11:47:14 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Sun, 05 Oct 2025 12:45:35 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Sun, 05 Oct 2025 12:45:35 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Sun, 05 Oct 2025 14:30:29 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Sun, 05 Oct 2025 14:30:29 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
+Mon, 06 Oct 2025 00:26:23 GMT ==> (Main.ts):  Server is running on http://localhost:2025 
+
+Mon, 06 Oct 2025 00:26:23 GMT ==> (DatabaseConnection.ts):  Database server is connected! 
+
